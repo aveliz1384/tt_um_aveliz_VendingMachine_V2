@@ -30,8 +30,8 @@ pinout:
   ui[2]: "dir_entrada"
   ui[3]: "color[0]"
   ui[4]: "color[1]"
-  ui[5]: "enable_clk"
-  ui[6]: "clk_ex"
+  ui[5]: ""
+  ui[6]: ""
   ui[7]: ""
 
   # Outputs
